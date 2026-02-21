@@ -104,6 +104,51 @@
 
 ---
 
+## Phase 5: Next.js (Weeks 13–16)
+
+> Next.js is **the production React framework** — used by Vercel, Netflix, TikTok, Notion, and most modern companies. It adds routing, server-side rendering, API routes, and deployment out of the box. This is what you'll actually use on real projects and jobs.
+
+### 📺 Watch
+
+| # | Course | Duration |
+|---|--------|----------|
+| 1 | [JavaScript Mastery — Next.js 14 Full Course](https://www.youtube.com/watch?v=wm5gMKuwSYk) | 5h |
+| 2 | [Traversy Media — Next.js Crash Course 2024](https://www.youtube.com/watch?v=Y6KDk5iyrYE) | 1h |
+| 3 | [Lee Robinson (Vercel) — Next.js App Router](https://www.youtube.com/watch?v=gSSsZReIFRk) | 45 min |
+
+### Key Concepts
+
+| Concept | What It Is |
+|---------|-----------|
+| **App Router** | File-based routing using folders (`app/about/page.tsx`) |
+| **Server Components** | Components that render on the server — faster, less JS shipped |
+| **Client Components** | Interactive components that run in the browser (`"use client"`) |
+| **Server Actions** | Run backend logic directly from React components |
+| **API Routes** | Build backend endpoints inside your Next.js project (`app/api/`) |
+| **SSR / SSG / ISR** | Server-side rendering, static generation, incremental regeneration |
+| **Middleware** | Run code before a request is completed (auth checks, redirects) |
+| **Image & Font Optimization** | Built-in `<Image>` and `next/font` for performance |
+
+### 🔨 Build Solo (no tutorials)
+
+| Project | Description | Practice |
+|---------|-------------|----------|
+| Personal Blog | Markdown-based blog with dynamic routes, SEO meta tags, dark mode | App Router, dynamic routes, SSG, metadata API |
+| Full-Stack CRUD App | Build a bookmark manager or notes app with database | Server Actions, API routes, form handling, Prisma + PostgreSQL |
+| E-commerce Store | Product listing, cart, checkout page, search & filter | Server/Client components, data fetching, state management |
+
+### 🔗 Useful Resources
+
+- [Next.js Official Docs](https://nextjs.org/docs) — the best reference, always start here
+- [Next.js Learn Course](https://nextjs.org/learn) — free interactive tutorial by Vercel
+- [Vercel Templates](https://vercel.com/templates/next.js) — starter templates to study
+
+### ✅ Outcome
+
+> You can build and deploy full-stack production apps with React + Next.js — the most in-demand stack in 2025
+
+---
+
 ## 📌 Key Rules to Avoid Tutorial Hell
 
 1. **One course per topic, maximum** — watch it, build projects, move on
@@ -142,6 +187,89 @@
 | 9–11 | React | freeCodeCamp React 2024 |
 | 12 | React reinforcement | Traversy Media React 2024 |
 | 13 | React solo builds | Task manager + GitHub finder + Countries app |
+| 13–14 | Next.js | JavaScript Mastery + Traversy Media courses |
+| 15–16 | Next.js solo builds | Blog + CRUD app + E-commerce store |
+
+---
+
+---
+
+## 🔥 Advanced Topics (After Week 13)
+
+> Once you're comfortable with React + Tailwind, level up with these topics to become a well-rounded frontend developer.
+
+### Git & GitHub
+
+> Learn Git **early** — ideally start using it from Phase 2 onwards. Push every solo project to GitHub.
+
+| # | Resource | Duration |
+|---|----------|----------|
+| 1 | [freeCodeCamp — Git and GitHub for Beginners](https://www.youtube.com/watch?v=RGOj5yH7evk) | 1h |
+| 2 | [Traversy Media — Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc) | 30 min |
+| 3 | [Fireship — Git It? How to use Git and GitHub](https://www.youtube.com/watch?v=HkdAHXoRtos) | 12 min |
+
+**Key concepts:**
+- `git init`, `git add`, `git commit`, `git push`, `git pull`
+- Branching & merging (`git branch`, `git checkout`, `git merge`)
+- Pull requests on GitHub
+- `.gitignore` file
+- Resolving merge conflicts
+
+**Daily workflow:**
+```
+git add .
+git commit -m "add weather app project"
+git push origin main
+```
+
+**Why it matters:** Every employer and client expects you to use Git. Your GitHub profile = your developer resume. Start pushing code from day one.
+
+### TypeScript
+
+| # | Resource | Duration |
+|---|----------|----------|
+| 1 | [Traversy Media — TypeScript Crash Course](https://www.youtube.com/watch?v=BCg4U1FzODs) | 1.5h |
+| 2 | [Matt Pocock — Beginner's TypeScript Tutorial](https://www.youtube.com/watch?v=p6dO9u0M7MQ) | 1h |
+| 3 | [freeCodeCamp — React & TypeScript Full Course](https://www.youtube.com/watch?v=FJDVKeh7RJI) | 2h |
+
+**Key concepts:** Type annotations, interfaces, generics, type narrowing, typing props/state in React
+
+### Authentication & Authorization
+
+| # | Resource | Duration |
+|---|----------|----------|
+| 1 | [Web Dev Simplified — JWT Authentication](https://www.youtube.com/watch?v=mbsmsi7l3r4) | 30 min |
+| 2 | [Traversy Media — Session vs Token Authentication](https://www.youtube.com/watch?v=UBUNrFtufWo) | 40 min |
+| 3 | [freeCodeCamp — Auth.js (NextAuth) Full Tutorial](https://www.youtube.com/watch?v=JnPjsvS5bEk) | 2h |
+
+**Key concepts:**
+- **Authentication** — verifying who the user is (login/register)
+- **Authorization** — what the user is allowed to do (roles, permissions)
+- **JWT (JSON Web Tokens)** — stateless token-based auth
+- **OAuth / Social Login** — login with Google, GitHub, etc.
+
+### Cookies, Sessions & Web Storage
+
+| Concept | What It Is | Use Case |
+|---------|-----------|----------|
+| **Cookies** | Small data stored by the browser, sent with every request | Auth tokens, user preferences, tracking |
+| **Session** | Server-side storage tied to a session ID (stored in a cookie) | Secure login state, shopping carts |
+| **Session Storage** | Browser storage that clears when tab closes | Temporary form data, one-time wizards |
+| **Local Storage** | Browser storage that persists until manually cleared | User settings, dark mode preference, cached data |
+
+| # | Resource | Duration |
+|---|----------|----------|
+| 1 | [Web Dev Simplified — Cookies vs localStorage vs sessionStorage](https://www.youtube.com/watch?v=GihQAC1I39Q) | 12 min |
+| 2 | [Traversy Media — JavaScript Cookies vs localStorage vs sessionStorage](https://www.youtube.com/watch?v=AwicscsvGLg) | 18 min |
+
+### Other Topics Worth Exploring
+
+| Topic | Why It Matters |
+|-------|---------------|
+| **REST API design** | Understand how frontend talks to backend |
+| **Testing (Vitest / React Testing Library)** | Write tests to catch bugs before users do |
+| **CI/CD & Deployment** | Auto-deploy with Vercel, Netlify, or GitHub Actions |
+| **Web Accessibility (a11y)** | Make your sites usable for everyone |
 
 ---
 
